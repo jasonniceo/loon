@@ -1,4 +1,4 @@
-#!name=Reloc Anti-Snapback
+#!name=Reloc防回弹代理规则
 #!desc=Block Apple Wi-Fi/Cell location verification domains (gs-loc) to stabilize long-distance virtual GPS without breaking Apple Maps.
 
 [Rule]
