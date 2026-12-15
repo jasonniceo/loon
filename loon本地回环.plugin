@@ -1,6 +1,6 @@
 #!name = loon本地回环
-#!desc = SideStore 10.7.0.1 device loopback. Requires Loon Build 1007 or later.
-#!homepage = https://loon0x00.github.io/docs/Plugin/#ip-rewrite
+#!desc = 配置[General]中添加参数 include-tun，与 bypass-tun 作用相反：让指定 IPv4 网段进入 Loon 的 TUN，具体实现参考文档：https://nsloon.app/docs/General/#include-tun
+#!homepage = https://nsloon.app/docs/General/#include-tun
 #!system = iOS,iPadOS
 
 [General]
